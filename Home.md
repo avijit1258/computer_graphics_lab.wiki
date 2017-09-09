@@ -5,6 +5,6 @@ Tools : Ubuntu , terminal , vim , GPP compiler , SDL-libgraph
 * Circle draw using Bresenhams algorithm
 * Straight Line draw using Bresenhams algorithm
 
-#Circle Draw
+# Circle Draw
 
-#Straight Line Draw
+# Straight Line Draw
