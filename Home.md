@@ -8,3 +8,5 @@ Tools : Ubuntu , terminal , vim , GPP compiler , SDL-libgraph
 # Circle Draw
 
 # Straight Line Draw
+For drawing straight line for different values of slope I followed the following article
+[Bresenham Line for different slope](https://www.cs.helsinki.fi/group/goa/mallinnus/lines/bresenh.html)
